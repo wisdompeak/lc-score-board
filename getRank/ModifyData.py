@@ -2654,8 +2654,8 @@ for contest in range(373,504+1):
      data["G_lory"][str(contest)]=[-2,0]     
 '''
      
-data["jdeptct"] = data["peichaoD"]
-data.pop("peichaoD")
+# data["jdeptct"] = data["peichaoD"]
+# data.pop("peichaoD")
 
 # data["94l9Ruf6FK"] = data["Shirleyyu669"]
 # data.pop("Shirleyyu669")
@@ -3083,7 +3083,8 @@ contests["522"] = 25707
 contests["523"] = 24912
 contests["524"] = 19752
 contests["525"] = 22099
-contests["526"] = 20855
+contests["526"] = 20587
+contests["527"] = 13163
 
 json_str = json.dumps(contests)
 
