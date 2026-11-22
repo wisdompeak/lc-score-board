@@ -3085,7 +3085,8 @@ contests["524"] = 19752
 contests["525"] = 22099
 contests["526"] = 20587
 contests["527"] = 12969
-contests["528"] = 19521
+contests["528"] = 17349
+contests["529"] = 19326
 
 json_str = json.dumps(contests)
 
